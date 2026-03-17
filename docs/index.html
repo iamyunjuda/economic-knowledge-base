@@ -7,37 +7,55 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  
   <button class="snb-toggle" aria-label="메뉴 열기">☰</button>
+  <div class="snb-overlay"></div>
   <div class="layout">
     <nav class="snb">
   <div class="snb-header">
     <h1>Economic KB</h1>
     <p>경제 지식 베이스</p>
   </div>
-  <a class="snb-link active" href="index.html">홈</a>
-  <div class="snb-category">
-    <div class="snb-category-title">경제 이론</div>
-    <a class="snb-link" href="private-equity-fund.html">사모펀드, 그게 뭔데</a>
+  <div class="snb-nav">
+    <a class="snb-home active" href="index.html"><span class="icon">🏠</span> 홈</a>
+    <div class="snb-category">
+      <div class="snb-category-title">💡 경제 이론</div>
+      <a class="snb-link" href="private-equity-fund.html">사모펀드, 그게 뭔데</a>
+    </div>
   </div>
+  <div class="snb-footer"><p>Economic Knowledge Base</p></div>
 </nav>
     <main class="main-content">
       
-    <div class="article-header">
-      <h1>Economic Knowledge Base</h1>
-      <div class="article-meta">
-        <span>총 1개의 글</span>
+      <div class="index-hero">
+        <h1>Economic<br>Knowledge Base</h1>
+        <p class="subtitle">경제 이론 · 뉴스 분석 · 매매 일지</p>
+        <div class="index-stats">
+          <div class="stat-item"><div class="stat-number">1</div><div class="stat-label">총 글</div></div><div class="stat-item"><div class="stat-number">1</div><div class="stat-label">경제 이론</div></div><div class="stat-item"><div class="stat-number">0</div><div class="stat-label">경제 뉴스</div></div><div class="stat-item"><div class="stat-number">0</div><div class="stat-label">매매 일지</div></div>
+        </div>
       </div>
-    </div>
-    <div class="index-grid">
       
-      <a class="index-card" href="private-equity-fund.html">
-        <span class="category-badge badge-theory">경제 이론</span>
-        <h3>사모펀드, 그게 뭔데</h3>
-        <p>1.요즘 뉴스를 보면 &quot;사모펀드&quot;라는 단어가 심심치 않게 나온다.</p>
-      </a>
-    </div>
+      <div class="index-section">
+        <div class="index-section-header">
+          <h2>💡 경제 이론</h2>
+          <span class="index-section-count">1개</span>
+        </div>
+        <div class="index-grid">
+          
+          <a class="index-card" href="private-equity-fund.html">
+            <span class="category-badge badge-theory">💡 경제 이론</span>
+            <h3>사모펀드, 그게 뭔데</h3>
+            <p>요즘 뉴스를 보면 &quot;사모펀드&quot;라는 단어가 심심치 않게 나온다.</p>
+            <span class="card-arrow">읽기 →</span>
+          </a>
+        </div>
+      </div>
+      <footer class="page-footer">
+        <p>Economic Knowledge Base</p>
+      </footer>
     </main>
   </div>
+  <button class="back-to-top" aria-label="맨 위로">↑</button>
   <script src="js/main.js"></script>
 </body>
 </html>
